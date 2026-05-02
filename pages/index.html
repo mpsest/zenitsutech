@@ -24,32 +24,60 @@
   </head>
   <body>
     <header>
-      <img
-        src="/assets/images/zenitsutech-logo.svg"
-        width="35px"
-        height="35px"
-        alt="ZenitsuTech logo"
-      />
-      <p>ZenitsuTech</p>
-      <nav>
-        <ul>
-          <li>
-            <a href="/pages/index.html">Home</a>
-          </li>
-          <li>
-            <a href="/pages/about.html">About us</a>
-          </li>
-          <li>
-            <a href="/pages/services.html">Services</a>
-          </li>
-          <li>
-            <a href="/pages/contacts.html">Contacts</a>
-          </li>
-        </ul>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary px-4">
+        <div class="container-fluid justify-content-between">
+          <a class="navbar-brand d-flex align-items-center g-3" href="#"
+            ><img
+              src="/assets/images/zenitsutech-logo.svg"
+              width="35px"
+              height="35px"
+              alt="ZenitsuTech logo"
+            />ZenitsuTech</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse justify-content-end" id="navbarNavAltMarkup">
+            <div class="navbar-nav text-end">
+              <a class="nav-link active" href="/pages/index.html">Home</a>
+              <a class="nav-link" href="/pages/about.html">About us</a>
+              <a class="nav-link" href="/pages/services.html">Services</a>
+              <a class="nav-link" href="/pages/contacts.html">Contacts</a>
+            </div>
+          </div>
+        </div>
       </nav>
     </header>
     <main></main>
-
-    <footer></footer>
+    <footer>
+      <div
+        class="d-flex flex-wrap justify-content-between align-items-center px-5 py-3 my-4 border-top"
+      >
+        <p class="col-md-4 mb-0 text-body-secondary">© 2026 ZenitsuTech, lda</p>
+        <ul class="nav col-md-4 justify-content-end">
+          <li class="nav-item">
+            <a href="/pages/index.html" class="nav-link px-2 text-body-secondary">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="/pages/about.html" class="nav-link px-2 text-body-secondary">About us</a>
+          </li>
+          <li class="nav-item">
+            <a href="/pages/services.html" class="nav-link px-2 text-body-secondary">Services</a>
+          </li>
+          <li class="nav-item">
+            <a href="/pages/contacts.html" class="nav-link px-2 text-body-secondary">Contacts</a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+    <script src="../assets/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>

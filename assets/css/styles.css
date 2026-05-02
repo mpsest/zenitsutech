@@ -1,7 +1,11 @@
-:root{
+:root {
     --blue: #007CC1;
     --darkerBlue: #034276;
     --yellow: #FBDA56;
     --white: #ffffff;
-    --black: #000000; 
+    --black: #000000;
+}
+
+body {
+    font-family: "Lato", sans-serif;
 }
