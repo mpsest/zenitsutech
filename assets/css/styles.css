@@ -13,6 +13,10 @@ body {
   font-family: "lato", sans-serif;
 }
 
+.bg-teal {
+  background-color: var(--teal);
+}
+
 /*Navbar styles: */
 .navbar {
   background: var(--white);
@@ -61,7 +65,7 @@ body {
 /*Hero styles: */
 .hero {
   min-height: 88vh;
-  padding: 130px 0 90px;
+  padding: 130px 30px 90px;
 }
 
 .hero.hero-home {
@@ -83,6 +87,41 @@ body {
   background: var(--white);
   border-bottom: 1px solid rgba(0, 0, 0, 0.08);
 }
+.page-hero.about {
+  background: linear-gradient(120deg, var(--teal), #fff 65%);
+}
+
+.metric {
+  /*Statistics @ about page: */
+  color: var(--slate-grey);
+  font-size: clamp(2.6rem, 6vw, 4.4rem);
+  font-weight: 900;
+  line-height: 1;
+}
+
+.icon-box {
+  width: 48px;
+  height: 48px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 8px;
+  background: var(--yellow);
+  color: var(--black);
+}
+
+.icon-box.teal {
+  background: var(--teal);
+}
+
+.icon-box.coral {
+  background: var(--coral);
+}
+
+.feature-card {
+  border: 1px solid rgba(0, 0, 0, 0.09);
+  border-radius: 8px;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.06);
+}
 
 /*Titles and subtitles styles: */
 .subtitle {
@@ -103,6 +142,10 @@ body {
 /*Section styles: */
 .section-spacing {
   padding: 88px 0;
+}
+
+.section-muted {
+  background: var(--white);
 }
 
 /*Footer styles*/
