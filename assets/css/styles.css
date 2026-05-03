@@ -12,12 +12,17 @@ body {
   color: var(--black);
   font-family: "lato", sans-serif;
 }
-
+/*Background styles: */
 .bg-teal {
   background-color: var(--teal);
 }
 
-/*Navbar styles: */
+.bg-black {
+  background-color: var(--black);
+  color: var(--white);
+}
+
+/*Navbar and footer links styles: */
 .navbar {
   background: var(--white);
   backdrop-filter: blur(
@@ -27,19 +32,35 @@ body {
 
 .nav-link,
 .btn {
-  font-weight: 750;
+  font-weight: 500;
 }
 
 .nav-link {
-  color: rgba(0, 0, 0, 0.66);
+  color: var(--black);
 }
 
 .nav-link.active {
-  color: var(--black);
+  --bs-navbar-active-color: var(--teal);
+  font-weight: 600;
 }
 
 .nav-link:hover {
   color: var(--yellow);
+  font-weight: 600;
+}
+
+footer .nav-link {
+  color: var(--white);
+}
+
+footer .nav-link.active {
+  color: var(--yellow);
+  font-weight: 600;
+}
+
+footer .nav-link:hover {
+  color: var(--coral);
+  font-weight: 600;
 }
 
 /*Button styles: */
@@ -48,15 +69,18 @@ body {
 }
 
 .btn-primary {
-  --bs-btn-bg: var(--black);
-  --bs-btn-border-color: var(--black);
-  --bs-btn-hover-bg: var(--slate-grey);
-  --bs-btn-hover-border-color: var(--slate-grey);
+  /*Adding my colors to the bootstrap variables*/
+  --bs-btn-bg: var(--teal);
+  --bs-btn-border-color: var(--teal);
+  --bs-btn-hover-bg: var(--coral);
+  --bs-btn-hover-border-color: var(--coral);
 }
 
 .btn-outline-primary {
-  --bs-btn-color: var(--black);
-  --bs-btn-border-color: var(--black);
+  /*Adding my colors to the bootstrap variables*/
+  --bs-btn-bg: var(--slate-grey);
+  --bs-btn-border-color: var(--slate-grey);
+  --bs-btn-color: var(--white);
   --bs-btn-hover-bg: var(--yellow);
   --bs-btn-hover-border-color: var(--yellow);
   --bs-btn-hover-color: var(--black);
@@ -88,7 +112,11 @@ body {
   border-bottom: 1px solid rgba(0, 0, 0, 0.08);
 }
 .page-hero.about {
-  background: linear-gradient(120deg, var(--teal), #fff 65%);
+  background: linear-gradient(120deg, var(--teal), #fff 75%);
+}
+
+.page-hero.services {
+  background: linear-gradient(120deg, var(--slate-grey), #fff 85%);
 }
 
 .metric {
@@ -123,13 +151,32 @@ body {
   box-shadow: 0 18px 44px rgba(0, 0, 0, 0.06);
 }
 
-/*Titles and subtitles styles: */
+/*Titles, subtitles and text styles: */
 .subtitle {
-  color: var(--coral);
   font-size: 0.8rem;
   font-weight: 900;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+.text-yellow {
+  color: var(--yellow);
+}
+
+.text-coral {
+  color: var(--coral);
+}
+
+.text-white {
+  color: var(--white);
+}
+
+.text-slate-grey {
+  color: var(--slate-grey);
+}
+
+.text-teal {
+  color: var(--teal);
 }
 
 .display-1,
