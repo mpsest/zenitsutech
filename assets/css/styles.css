@@ -111,12 +111,17 @@ footer .nav-link:hover {
   background: var(--white);
   border-bottom: 1px solid rgba(0, 0, 0, 0.08);
 }
+
 .page-hero.about {
   background: linear-gradient(120deg, var(--teal), #fff 75%);
 }
 
 .page-hero.services {
   background: linear-gradient(120deg, var(--slate-grey), #fff 85%);
+}
+
+.page-hero.contacts {
+  background: linear-gradient(120deg, var(--yellow), #fff 75%);
 }
 
 .metric {
