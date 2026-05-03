@@ -1,11 +1,85 @@
+/*Colors and font*/
 :root {
-    --blue: #007CC1;
-    --darkerBlue: #034276;
-    --yellow: #FBDA56;
-    --white: #ffffff;
-    --black: #000000;
+  --teal: #8db1ab;
+  --yellow: #fbda56;
+  --slate-grey: #587792;
+  --coral: #f78154;
+  --black: #000000;
+  --white: #f6f8f7;
 }
 
 body {
-    font-family: "Lato", sans-serif;
+  color: var(--black);
+  font-family: "lato", sans-serif;
+}
+
+/*Navbar styles: */
+.navbar {
+  background: var(--white);
+  backdrop-filter: blur(
+    16px
+  ); /*Para fazer blur não tem de ser transparente???*/
+}
+
+.nav-link,
+.btn {
+  font-weight: 750;
+}
+
+.nav-link {
+  color: rgba(0, 0, 0, 0.66);
+}
+
+.nav-link.active {
+  color: var(--black);
+}
+
+.nav-link:hover {
+  color: var(--yellow);
+}
+
+/*Button styles: */
+.btn {
+  border-radius: 8px;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--black);
+  --bs-btn-border-color: var(--black);
+  --bs-btn-hover-bg: var(--slate-grey);
+  --bs-btn-hover-border-color: var(--slate-grey);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--black);
+  --bs-btn-border-color: var(--black);
+  --bs-btn-hover-bg: var(--yellow);
+  --bs-btn-hover-border-color: var(--yellow);
+  --bs-btn-hover-color: var(--black);
+}
+
+/*Hero styles: */
+.hero {
+  min-height: 88vh;
+  padding: 130px 0 90px;
+}
+
+.hero.hero-home {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.84),
+      rgba(0, 0, 0, 0.58) 42%,
+      rgba(0, 0, 0, 0.06)
+    ),
+    url("/assets/images/hero.svg"); /*Background image*/
+  background-position: center;
+  background-size: cover;
+  color: var(--white);
+}
+
+.page-hero {
+  padding: 138px 0 86px;
+  background: var(--white);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
 }

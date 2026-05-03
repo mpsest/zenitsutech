@@ -9,9 +9,13 @@
       href="/assets/images/zenitsutech-favicon.ico"
       type="image/x-icon"
     />
-    <!--'Bootstrap' css-->
+    <!--Bootstrap css and icons-->
     <link rel="stylesheet" href="/assets/css/bootstrap.min.css" />
-    <!--'Lato' font embeded code-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <!--Lato font embeded code-->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -24,43 +28,82 @@
   </head>
   <body>
     <header>
-      <nav class="navbar navbar-expand-lg bg-body-tertiary px-4">
-        <div class="container-fluid justify-content-between">
-          <a class="navbar-brand d-flex align-items-center gap-2" href="#"
-            ><img
-              src="/assets/images/zenitsutech-logo.svg"
+      <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+          <a
+            class="navbar-brand d-flex align-items-center gap-2"
+            href="index.html"
+          >
+            <img
               width="35px"
               height="35px"
-              alt="ZenitsuTech logo"
-            />ZenitsuTech</a
+              src="/assets/images/zenitsutech-logo.svg"
+              alt="ZenitsuTech logo in yellow"
+            />
+            ZenitsuTech</a
           >
           <button
             class="navbar-toggler"
             type="button"
             data-bs-toggle="collapse"
-            data-bs-target="#navbarNavAltMarkup"
-            aria-controls="navbarNavAltMarkup"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
             aria-expanded="false"
             aria-label="Toggle navigation"
           >
             <span class="navbar-toggler-icon"></span>
           </button>
-          <div
-            class="collapse navbar-collapse justify-content-end"
-            id="navbarNavAltMarkup"
-          >
-            <div class="navbar-nav text-end">
-              <a class="nav-link active" href="/pages/index.html">Home</a>
-              <a class="nav-link" href="/pages/about.html">About us</a>
-              <a class="nav-link" href="/pages/services.html">Services</a>
-              <a class="nav-link" href="/pages/contacts.html">Contacts</a>
-            </div>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul
+              class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-2"
+            >
+              <li class="nav-item">
+                <a class="nav-link active" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="services.html">Services</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contacts</a>
+              </li>
+              <li class="nav-item ms-lg-2">
+                <a class="btn btn-primary" href="contact.html"
+                  >Start a project</a
+                >
+              </li>
+            </ul>
           </div>
         </div>
       </nav>
     </header>
     <main>
-      <div class="px-4 py-5 my-5 text-center">
+      <div class="hero hero-home">
+        <div class="container">
+          <div class="col-lg-8 col-xl-7 reveal">
+            <p class="kicker">Lorem, ipsum dolor sit ametos quisquam.</p>
+            <h1 class="display-1 mb-4">ZenitsuTech</h1>
+            <p class="lead fs-4 mb-4">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
+              quasi id, et sapiente saepe vitae, voluptas distinctio quidem
+              necessitatibus dolore odio illo voluptatem iure a! Corrupti eius
+              voluptate suscipit rerum!
+            </p>
+            <div class="d-flex flex-column flex-sm-row gap-3">
+              <a class="btn btn-primary btn-lg" href="services.html"
+                ><i class="bi bi-grid-1x2-fill me-2"></i>Lorem lorem lorem</a
+              >
+              <a class="btn btn-outline-light btn-lg" href="about.html"
+                ><i class="bi bi-arrow-right-circle me-2"></i>Lorem lorem</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero px-4 py-5 text-center">
         <img
           class="d-block mx-auto mb-4"
           src="/docs/5.3/assets/brand/bootstrap-logo.svg"
@@ -71,69 +114,76 @@
         <h1 class="display-5 fw-bold text-body-emphasis">Centered hero</h1>
         <div class="col-lg-6 mx-auto">
           <p class="lead mb-4">
-            Quickly design and customize responsive mobile-first sites with
-            Bootstrap, the world’s most popular front-end open source toolkit,
-            featuring Sass variables and mixins, responsive grid system,
-            extensive prebuilt components, and powerful JavaScript plugins.
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo,
+            aut eligendi ut ab ipsam est necessitatibus molestiae, quidem
+            distinctio architecto dolore eveniet facere aliquid laudantium
+            dignissimos? Eius nam distinctio voluptate!
           </p>
           <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
             <button type="button" class="btn btn-primary btn-lg px-4 gap-3">
-              Primary button
+              Our services
             </button>
             <button type="button" class="btn btn-outline-secondary btn-lg px-4">
-              Secondary
+              Get in touch
             </button>
           </div>
         </div>
       </div>
-      <div class="container">
-        <div class="row row-cols-2 row-cols-lg-4 g-3">
-          <div class="col">
-            <div class="card">
-              <img src="..." class="card-img-top" alt="..." />
-              <div class="card-body">
-                <h5 class="card-title">Clean Code</h5>
-                <p class="card-text">
-                  Writing maintainable, scalable code following best practices
+
+      <div class="section-pad">
+        <div class="container">
+          <div class="row align-items-end mb-5 reveal">
+            <div class="col-lg-7">
+              <p class="subtitle">Lorem ipsum</p>
+              <h2 class="display-5">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+              </h2>
+            </div>
+            <div class="col-lg-5">
+              <p class="text-secondary fs-5 mb-0">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit
+                adipisicing elit.
+              </p>
+            </div>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-4 reveal">
+              <div class="card feature-card p-4">
+                <span class="icon-box mb-4"
+                  ><i class="bi bi-window-stack"></i
+                ></span>
+                <h3>Lorem ipsum</h3>
+                <p class="text-secondary mb-0">
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit.
                 </p>
               </div>
             </div>
-          </div>
-          <div class="col">
-            <div class="card">
-              <img src="..." class="card-img-top" alt="..." />
-              <div class="card-body">
-                <h5 class="card-title">Clean Code</h5>
-                <p class="card-text">
-                  Writing maintainable, scalable code following best practices
+            <div class="col-md-4 reveal">
+              <div class="card feature-card p-4">
+                <span class="icon-box teal mb-4"
+                  ><i class="bi bi-palette2"></i
+                ></span>
+                <h3>Lorem ipsum</h3>
+                <p class="text-secondary mb-0">
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit.
                 </p>
               </div>
             </div>
-          </div>
-          <div class="col">
-            <div class="card">
-              <img src="..." class="card-img-top" alt="..." />
-              <div class="card-body">
-                <h5 class="card-title">Clean Code</h5>
-                <p class="card-text">
-                  Writing maintainable, scalable code following best practices
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col">
-            <div class="card">
-              <img src="..." class="card-img-top" alt="..." />
-              <div class="card-body">
-                <h5 class="card-title">Clean Code</h5>
-                <p class="card-text">
-                  Writing maintainable, scalable code following best practices
+            <div class="col-md-4 reveal">
+              <div class="card feature-card p-4">
+                <span class="icon-box coral mb-4"
+                  ><i class="bi bi-graph-up-arrow"></i
+                ></span>
+                <h3>Lorem ipsum</h3>
+                <p class="text-secondary mb-0">
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit.
                 </p>
               </div>
             </div>
           </div>
         </div>
       </div>
+
       <div class="container my-5">
         <div class="p-5 text-center bg-body-tertiary rounded-3">
           <svg
@@ -147,15 +197,11 @@
           </svg>
           <h1 class="text-body-emphasis">Ready to start your project?</h1>
           <p class="col-lg-8 mx-auto fs-5 text-muted">
-           Let's work together to bring your ideas to life with cutting-edge technology.
-
-
+            Let's work together to bring your ideas to life with cutting-edge
+            technology.
           </p>
           <div class="d-inline-flex gap-2 mb-5">
-            <button
-              class="btn btn-primary btn-lg px-4 rounded-2"
-              type="button"
-            >
+            <button class="btn btn-primary btn-lg px-4 rounded-2" type="button">
               Contact us today
             </button>
           </div>
