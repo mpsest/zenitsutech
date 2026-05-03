@@ -83,3 +83,39 @@ body {
   background: var(--white);
   border-bottom: 1px solid rgba(0, 0, 0, 0.08);
 }
+
+/*Titles and subtitles styles: */
+.subtitle {
+  color: var(--coral);
+  font-size: 0.8rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.display-1,
+.display-3,
+.display-5 {
+  font-weight: 850;
+  letter-spacing: 0;
+}
+
+/*Section styles: */
+.section-spacing {
+  padding: 88px 0;
+}
+
+/*Footer styles*/
+.footer {
+  background: var(--black);
+  color: #fff;
+}
+
+.footer a {
+  color: rgba(255, 255, 255, 0.78);
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: var(--yellow);
+}
