@@ -227,8 +227,10 @@ footer svg:active {
 .section-muted {
   background: var(--white);
 }
-/*Changing BS accordion styles to incorporate my colors: */
+
+/*BS Accordion */
 .accordion {
+  /*Changing BS accordion styles to incorporate my colors: */
   --bs-accordion-color: var(--white);
   --bs-accordion-bg: var(--slate-grey);
   --bs-accordion-border-color: var(---slate-grey);
