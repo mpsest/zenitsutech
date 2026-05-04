@@ -141,7 +141,7 @@ footer svg:active {
       rgba(0, 0, 0, 0.58) 42%,
       rgba(0, 0, 0, 0.06)
     ),
-    url("/assets/images/hero.svg"); /*Background image*/
+    url("../images/hero.svg"); /*Background image*/
   background-position: center;
   background-size: cover;
   color: var(--white);
