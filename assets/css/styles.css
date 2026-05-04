@@ -22,6 +22,11 @@ body {
   color: var(--white);
 }
 
+.bg-yellow {
+  background-color: var(--yellow);
+  color: var(--black);
+}
+
 /*Navbar links styles: */
 .navbar {
   background: var(--white);
@@ -238,4 +243,34 @@ footer svg:active {
   --bs-accordion-btn-bg: var(--teal);
   --bs-accordion-active-color: var(--black);
   --bs-accordion-active-bg: var(--yellow);
+}
+
+.back-to-top {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 20;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 8px;
+  color: var(--black);
+  background: var(--teal);
+  opacity: 0;
+  transform: translateY(14px);
+  pointer-events: none;
+  transition: 0.25s ease;
+}
+
+.back-to-top:hover {
+  background: var(--slate-grey);
+  color: var(--white);
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
 }

@@ -1,3 +1,30 @@
+//Button backToTop:
+
+const backToTop = document.getElementById("backToTop");
+
+if (backToTop) {
+  const prefersReducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)",
+  ).matches;
+
+  const syncButton = () => {
+    backToTop.classList.toggle("is-visible", window.scrollY > 200);
+  };
+
+  window.addEventListener("scroll", syncButton, { passive: true });
+
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: prefersReducedMotion ? "auto" : "smooth",
+    });
+  });
+
+  syncButton();
+}
+
+// Form validation:
+
 const contactForm = document.getElementById("contactForm");
 const contactToast = document.getElementById("contactToast");
 const toastName = document.getElementById("toastName");
