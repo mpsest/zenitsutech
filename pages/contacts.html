@@ -156,7 +156,7 @@
             </div>
 
             <div class="col-lg-7">
-              <!--Form with HTML and Bootstrap validation-->
+              <!--Form with HTML, Bootstrap and JS validation-->
               <form
                 id="contactForm"
                 class="card border-0 rounded-2 shadow needs-validation p-4"
@@ -173,10 +173,14 @@
                       class="form-control"
                       id="name"
                       type="text"
+                      pattern="^[A-Za-zÀ-ÖØ-öø-ÿ\s]+$"
                       placeholder="Your name"
+                      autocomplete="name"
                       required
                     />
-                    <div class="invalid-feedback">Please enter your name.</div>
+                    <div class="invalid-feedback">
+                      <p>Please enter only letters, diacritics, and spaces.</p>
+                    </div>
                   </div>
                   <div class="col-md-6">
                     <label class="form-label" for="email">Email</label
@@ -184,11 +188,15 @@
                       class="form-control"
                       id="email"
                       type="email"
+                      pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$"
                       placeholder="you@example.com"
+                      autocomplete="email"
                       required
                     />
                     <div class="invalid-feedback">
-                      Please enter a valid email.
+                      <p>
+                        Please enter a valid email, like <i>you@example.com.</i>
+                      </p>
                     </div>
                   </div>
                   <div class="col-md-6">
@@ -202,7 +210,9 @@
                       <option>Front-end build</option>
                       <option>Launch care</option>
                     </select>
-                    <div class="invalid-feedback">Please choose a service.</div>
+                    <div class="invalid-feedback">
+                      <p>Please choose a service.</p>
+                    </div>
                   </div>
                   <div class="col-md-6">
                     <label class="form-label" for="budget">Budget</label
@@ -214,7 +224,9 @@
                       <option>$5k-$10k</option>
                       <option>$10k+</option>
                     </select>
-                    <div class="invalid-feedback">Please choose a budget.</div>
+                    <div class="invalid-feedback">
+                      <p>Please choose a budget.</p>
+                    </div>
                   </div>
                   <div class="col-12">
                     <label class="form-label" for="message"
@@ -227,7 +239,7 @@
                       required
                     ></textarea>
                     <div class="invalid-feedback">
-                      Please add a short project description.
+                      <p>Please add a short project description.</p>
                     </div>
                   </div>
                   <div

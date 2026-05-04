@@ -81,7 +81,7 @@ footer svg:active {
 }
 
 .btn-teal {
-  /*Adding my colors to the bootstrap variables*/
+  /*Adding my colors to the bootstrap variables (btn-primary)*/
   --bs-btn-bg: var(--teal);
   --bs-btn-border-color: var(--teal);
   --bs-btn-hover-bg: var(--coral);
@@ -89,7 +89,7 @@ footer svg:active {
 }
 
 .btn-yellow {
-  /*Adding my colors to the bootstrap variables (btn-outline-primary)*/
+  /*Adding my colors to the bootstrap variables (btn-primary)*/
   --bs-btn-bg: var(--yellow);
   --bs-btn-border-color: var(--yellow);
   --bs-btn-color: var(--black);
@@ -98,7 +98,7 @@ footer svg:active {
   --bs-btn-hover-color: var(--white);
 }
 .btn-outline-primary {
-  /*Adding my colors to the bootstrap variables*/
+  /*Adding my colors to the bootstrap variables (btn-outline-primary)*/
   --bs-btn-bg: var(--slate-grey);
   --bs-btn-border-color: var(--slate-grey);
   --bs-btn-color: var(--white);
@@ -176,12 +176,12 @@ footer svg:active {
   background: var(--slate-grey);
 }
 
+/*Cards style: */
 .feature-card {
   border: 1px solid rgba(0, 0, 0, 0.09);
   border-radius: 8px;
   box-shadow: 0 18px 44px rgba(0, 0, 0, 0.06);
-  width: 416px;
-  height: 236px;
+  height: 236px; /*VER TABLET SIZE ------- NOT WORKING PROPERLY*/
 }
 
 /*Titles, subtitles and text styles: */
@@ -236,18 +236,4 @@ footer svg:active {
   --bs-accordion-btn-bg: var(--teal);
   --bs-accordion-active-color: var(--black);
   --bs-accordion-active-bg: var(--yellow);
-}
-/*Footer styles*/
-.footer {
-  background: var(--black);
-  color: #fff;
-}
-
-.footer a {
-  color: rgba(255, 255, 255, 0.78);
-  text-decoration: none;
-}
-
-.footer a:hover {
-  color: var(--yellow);
 }
