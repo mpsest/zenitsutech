@@ -22,12 +22,9 @@ body {
   color: var(--white);
 }
 
-/*Navbar and footer links styles: */
+/*Navbar links styles: */
 .navbar {
   background: var(--white);
-  backdrop-filter: blur(
-    16px
-  ); /*Para fazer blur não tem de ser transparente???*/
 }
 
 .nav-link,
@@ -49,26 +46,41 @@ body {
   font-weight: 600;
 }
 
-footer .nav-link {
+/*Footer's icons(FontAwesome SVG) styles: */
+
+footer svg {
+  width: 35px;
+  height: 35px;
+  fill: currentColor;
+}
+
+footer svg.fill-yellow {
+  color: var(--yellow);
+}
+
+footer svg.fill-teal {
+  color: var(--teal);
+}
+
+footer svg.fill-slate-grey {
+  color: var(--slate-grey);
+}
+
+footer svg.fill-white {
   color: var(--white);
 }
 
-footer .nav-link.active {
-  color: var(--yellow);
-  font-weight: 600;
-}
-
-footer .nav-link:hover {
+footer svg:hover,
+footer svg.active,
+footer svg:active {
   color: var(--coral);
-  font-weight: 600;
 }
-
 /*Button styles: */
 .btn {
   border-radius: 8px;
 }
 
-.btn-primary {
+.btn-teal {
   /*Adding my colors to the bootstrap variables*/
   --bs-btn-bg: var(--teal);
   --bs-btn-border-color: var(--teal);
@@ -76,6 +88,15 @@ footer .nav-link:hover {
   --bs-btn-hover-border-color: var(--coral);
 }
 
+.btn-yellow {
+  /*Adding my colors to the bootstrap variables (btn-outline-primary)*/
+  --bs-btn-bg: var(--yellow);
+  --bs-btn-border-color: var(--yellow);
+  --bs-btn-color: var(--black);
+  --bs-btn-hover-bg: var(--slate-grey);
+  --bs-btn-hover-border-color: var(--slate-grey);
+  --bs-btn-hover-color: var(--white);
+}
 .btn-outline-primary {
   /*Adding my colors to the bootstrap variables*/
   --bs-btn-bg: var(--slate-grey);
@@ -132,6 +153,7 @@ footer .nav-link:hover {
   line-height: 1;
 }
 
+/*Icons' background: */
 .icon-box {
   width: 48px;
   height: 48px;
@@ -150,10 +172,16 @@ footer .nav-link:hover {
   background: var(--coral);
 }
 
+.icon-box.slate-grey {
+  background: var(--slate-grey);
+}
+
 .feature-card {
   border: 1px solid rgba(0, 0, 0, 0.09);
   border-radius: 8px;
   box-shadow: 0 18px 44px rgba(0, 0, 0, 0.06);
+  width: 416px;
+  height: 236px;
 }
 
 /*Titles, subtitles and text styles: */
@@ -199,7 +227,16 @@ footer .nav-link:hover {
 .section-muted {
   background: var(--white);
 }
-
+/*Changing BS accordion styles to incorporate my colors: */
+.accordion {
+  --bs-accordion-color: var(--white);
+  --bs-accordion-bg: var(--slate-grey);
+  --bs-accordion-border-color: var(---slate-grey);
+  --bs-accordion-btn-color: var(--black);
+  --bs-accordion-btn-bg: var(--teal);
+  --bs-accordion-active-color: var(--black);
+  --bs-accordion-active-bg: var(--yellow);
+}
 /*Footer styles*/
 .footer {
   background: var(--black);

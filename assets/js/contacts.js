@@ -12,7 +12,9 @@ contactForm.addEventListener("submit", (event) => {
   }
 
   const submittedName = document.getElementById("name").value.trim();
-  toastName.textContent = submittedName;
+  if (toastName) {
+    toastName.textContent = submittedName;
+  }
 
   const toast = bootstrap.Toast.getOrCreateInstance(contactToast);
   toast.show();
